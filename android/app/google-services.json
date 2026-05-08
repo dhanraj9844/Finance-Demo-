@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "326263109779",
+    "project_id": "finance-demo-26451",
+    "storage_bucket": "finance-demo-26451.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:326263109779:android:730284d3e6404785a27566",
+        "android_client_info": {
+          "package_name": "com.example.finance_demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCytmfZKpo7tUEk8SbyaFII6XLhyG8Lp20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
